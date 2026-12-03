@@ -103,9 +103,6 @@ export function AboutPage() {
                   />
                 </picture>
               </div>
-              <figcaption className="mt-2 font-mono text-[9px] uppercase tracking-[0.14em] text-muted/60">
-                Illustrative photography
-              </figcaption>
             </figure>
           </div>
         </div>
@@ -117,7 +114,7 @@ export function AboutPage() {
             index="02"
             label="Values"
             title="The standards we hold ourselves to."
-            description="These values shape how engagements are scoped, delivered and reported. They are practical commitments, not decorative statements."
+            description="These values shape how engagements are scoped, delivered and reported."
           />
 
           <div className="mt-12 grid gap-x-10 gap-y-9 md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
