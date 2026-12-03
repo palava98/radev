@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /insights/article-template
+
+Sitemap: https://radev.online/sitemap.xml

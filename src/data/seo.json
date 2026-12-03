@@ -1,0 +1,69 @@
+{
+  "home": {
+    "path": "/",
+    "title": "RADEVSEC — Practical Cybersecurity Services in Cameroon",
+    "description": "RADEVSEC provides practical cybersecurity services that help businesses identify vulnerabilities, manage digital risks and strengthen their security posture.",
+    "ogType": "website"
+  },
+  "about": {
+    "path": "/about",
+    "title": "About RADEVSEC — Cybersecurity Advisory in Cameroon",
+    "description": "Learn how RADEVSEC approaches cybersecurity: practical assessments, clear reporting, confidentiality and guidance adapted to the realities of Cameroonian businesses.",
+    "ogType": "website"
+  },
+  "services": {
+    "path": "/services",
+    "title": "Cybersecurity Services — Assessments, Training & Response | RADEVSEC",
+    "description": "Explore RADEVSEC services: vulnerability assessment, penetration testing, awareness training, cloud security, incident response, threat intelligence and compliance.",
+    "ogType": "website"
+  },
+  "plans": {
+    "path": "/plans",
+    "title": "Subscription Plans — Annual Cybersecurity Packages | RADEVSEC",
+    "description": "Compare RADEVSEC's five annual cybersecurity subscriptions in XAF, from foundational awareness training to governance, risk and compliance support.",
+    "ogType": "website"
+  },
+  "approach": {
+    "path": "/approach",
+    "title": "Our Approach — Structured, Authorised Security Work | RADEVSEC",
+    "description": "See how RADEVSEC scopes, delivers and reports cybersecurity engagements: discovery, written authorisation, assessment, validation, reporting and review.",
+    "ogType": "website"
+  },
+  "insights": {
+    "path": "/insights",
+    "title": "Resources & Insights — Cybersecurity Guidance | RADEVSEC",
+    "description": "RADEVSEC's cybersecurity knowledge hub: practical guidance on awareness, vulnerability management, business security, cloud security, threat intelligence and risk.",
+    "ogType": "website"
+  },
+  "contact": {
+    "path": "/contact",
+    "title": "Contact RADEVSEC — Request a Cybersecurity Consultation",
+    "description": "Contact RADEVSEC to discuss a vulnerability assessment, employee awareness training, cloud security review or an annual cybersecurity subscription.",
+    "ogType": "website"
+  },
+  "privacy": {
+    "path": "/privacy",
+    "title": "Privacy Policy | RADEVSEC",
+    "description": "How RADEVSEC handles personal information submitted through this website. Draft policy pending legal review.",
+    "ogType": "website"
+  },
+  "terms": {
+    "path": "/terms",
+    "title": "Terms and Conditions | RADEVSEC",
+    "description": "Terms governing use of the RADEVSEC website. Draft terms pending legal review.",
+    "ogType": "website"
+  },
+  "cookies": {
+    "path": "/cookies",
+    "title": "Cookie Policy | RADEVSEC",
+    "description": "How the RADEVSEC website uses cookies and similar technologies. Draft policy pending legal review.",
+    "ogType": "website"
+  },
+  "articleTemplate": {
+    "path": "/insights/article-template",
+    "title": "Article Template | RADEVSEC",
+    "description": "Internal article layout template for the RADEVSEC insights section. Not published content.",
+    "ogType": "article",
+    "noindex": true
+  }
+}
