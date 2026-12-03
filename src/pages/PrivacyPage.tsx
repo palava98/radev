@@ -39,7 +39,7 @@ export function PrivacyPage() {
         <h2 id="who-we-are">Who this policy covers</h2>
         <p>
           This policy applies to the RADEVSEC website at{' '}
-          <a href="https://radev.online">https://radev.online</a>. RADEVSEC is responsible for the
+          <a href="https://www.radev.online">https://www.radev.online</a>. RADEVSEC is responsible for the
           personal information described in this policy.
         </p>
         <p>

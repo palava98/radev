@@ -20,7 +20,7 @@ function escapeHtml(value) {
 function headFor(page) {
   const title = escapeHtml(page.title)
   const description = escapeHtml(page.description)
-  const canonical = `https://radev.online${page.path === '/' ? '/' : page.path}`
+  const canonical = `https://www.radev.online${page.path === '/' ? '/' : page.path}`
   const robots = page.noindex ? 'noindex, nofollow' : 'index, follow'
   const type = page.ogType || 'website'
   return `    <title>${title}</title>
@@ -31,14 +31,14 @@ function headFor(page) {
     <meta property="og:title" content="${title}" />
     <meta property="og:description" content="${description}" />
     <meta property="og:url" content="${canonical}" />
-    <meta property="og:image" content="https://radev.online/og-image.png" />
+    <meta property="og:image" content="https://www.radev.online/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="RADEVSEC — Protecting Your Business, Securing Your Future." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${title}" />
     <meta name="twitter:description" content="${description}" />
-    <meta name="twitter:image" content="https://radev.online/og-image.png" />
+    <meta name="twitter:image" content="https://www.radev.online/og-image.png" />
     <meta name="robots" content="${robots}" />`
 }
 
@@ -68,8 +68,8 @@ await fs.writeFile(path.join(dist, '404.html'), notFound)
 const publicRoutes = routes.filter((page) => !page.noindex && page.path !== '/')
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://radev.online/</loc></url>
-${publicRoutes.map((page) => `  <url><loc>https://radev.online${page.path}</loc></url>`).join('\n')}
+  <url><loc>https://www.radev.online/</loc></url>
+${publicRoutes.map((page) => `  <url><loc>https://www.radev.online${page.path}</loc></url>`).join('\n')}
 </urlset>
 `
 await fs.writeFile(path.join(dist, 'sitemap.xml'), sitemap)

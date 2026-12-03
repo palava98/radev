@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: 'RADEVSEC',
-  url: 'https://radev.online',
-  domain: 'radev.online',
+  url: 'https://www.radev.online',
+  domain: 'www.radev.online',
   tagline: 'Protecting Your Business, Securing Your Future.',
   supportingPhrase: 'Cybersecurity. Clarity. Confidence.',
   description:
@@ -9,7 +9,7 @@ export const siteConfig = {
   market: 'Cameroon',
   serviceArea: 'Cameroon and international markets',
   contact: {
-    website: 'https://radev.online',
+    website: 'https://www.radev.online',
     location: 'Cameroon',
     telephone: null as string | null,
     email: null as string | null,

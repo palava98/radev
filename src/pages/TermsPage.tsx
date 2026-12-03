@@ -37,7 +37,7 @@ export function TermsPage() {
         <h2 id="about-these-terms">About these terms</h2>
         <p>
           These terms govern access to and use of the RADEVSEC website at{' '}
-          <a href="https://radev.online">https://radev.online</a>. By using the website, you agree to
+          <a href="https://www.radev.online">https://www.radev.online</a>. By using the website, you agree to
           these terms. If you do not agree, please do not use the site.
         </p>
         <p>

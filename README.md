@@ -40,7 +40,7 @@ delivery is inactive and returns a clear `503` response. No credentials are stor
 2. Set the build command to `npm run build`.
 3. Set the output directory to `dist`.
 4. Add the contact-form variables as encrypted Pages Function environment variables.
-5. Add `https://radev.online` as the custom domain.
+5. Add `https://www.radev.online` as the custom domain.
 6. Test `/api/contact` and a real enquiry after configuring email delivery.
 
 The legal pages are drafts and are explicitly marked as pending legal review. Confirm the legal
