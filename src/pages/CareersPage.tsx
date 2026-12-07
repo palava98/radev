@@ -24,7 +24,13 @@ export function CareersPage() {
       <PageHeader
         index="07"
         label="Careers"
-        title="BUILD WITH US. PROTECT WHAT MATTERS."
+        title={
+          <>
+            <span className="block">BUILD WITH US.</span>
+            <span className="mt-3 block">PROTECT WHAT MATTERS.</span>
+          </>
+        }
+        titleClassName="max-w-[22ch] leading-[1.08]"
         intro={
           <>
             <p>

@@ -8,6 +8,7 @@ type PageHeaderProps = {
   index: string
   label: string
   title: ReactNode
+  titleClassName?: string
   intro: ReactNode
   tone?: 'light' | 'dark'
   aside?: ReactNode
@@ -18,6 +19,7 @@ export function PageHeader({
   index,
   label,
   title,
+  titleClassName,
   intro,
   tone = 'light',
   aside,
@@ -59,6 +61,7 @@ export function PageHeader({
               className={cn(
                 'display-1 mt-6 max-w-[16ch]',
                 isDark ? 'text-white' : 'text-ink',
+                titleClassName,
               )}
             >
               {title}
