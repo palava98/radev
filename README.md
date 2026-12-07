@@ -22,8 +22,9 @@ The production build is written to `dist`. The post-build script creates static 
 
 ## Contact form configuration
 
-The Cloudflare Pages Function at `functions/api/contact.ts` uses Resend when these Pages
-environment variables are configured:
+The Cloudflare Worker entrypoint at `worker.ts` routes `/api/contact` and `/api/apply` to the
+backend handlers while serving the built site assets. Resend is used when these environment
+variables are configured:
 
 - `RESEND_API_KEY`
 - `CONTACT_TO` — one or more comma-separated recipient addresses
@@ -43,7 +44,7 @@ sends a notification through Resend. Documents are never written to `public/` or
 assets.
 
 Create a D1 database and an R2 bucket in Cloudflare, then apply
-`migrations/0001_applications.sql` to the D1 database. Bind them to the Pages project using:
+`migrations/0001_applications.sql` to the D1 database. Bind them to the Worker project using:
 
 - D1 binding name: `DB`
 - R2 bucket binding name: `APPLICATIONS_BUCKET`
