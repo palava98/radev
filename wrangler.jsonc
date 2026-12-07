@@ -19,5 +19,5 @@
       "binding": "APPLICATIONS_BUCKET",
       "bucket_name": "radevsec-application-files"
     }
-  }
+  ]
 }
