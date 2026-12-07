@@ -6,5 +6,18 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "radevsec-applications",
+      "database_id": "8705e2db-12e8-47c7-bda0-fb433ffb5314"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "APPLICATIONS_BUCKET",
+      "bucket_name": "radevsec-application-files"
+    }
   }
 }
