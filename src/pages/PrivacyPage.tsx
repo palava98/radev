@@ -9,6 +9,7 @@ const sections = [
   { id: 'who-we-are', label: 'Who this policy covers' },
   { id: 'information-we-collect', label: 'Information we collect' },
   { id: 'how-we-use', label: 'How we use information' },
+  { id: 'recruitment-information', label: 'Recruitment information' },
   { id: 'legal-basis', label: 'Legal basis' },
   { id: 'sharing', label: 'Sharing and disclosure' },
   { id: 'transfers', label: 'International transfers' },
@@ -78,6 +79,19 @@ export function PrivacyPage() {
         </ul>
         <p>
           We do not use contact form details for marketing without a separate, clear permission.
+        </p>
+
+        <h2 id="recruitment-information">Recruitment information</h2>
+        <p>
+          If you apply for an opportunity through the Careers page, we collect the information,
+          application responses and documents you submit for recruitment and application-review
+          purposes. CVs and supporting documents are stored in private application storage and are
+          not placed in a publicly accessible website directory.
+        </p>
+        <p>
+          Recruitment applications are retained only for as long as needed for the relevant
+          recruitment process and reasonable recruitment records. The retention period and access
+          arrangements must be confirmed during legal review.
         </p>
 
         <h2 id="legal-basis">Legal basis</h2>

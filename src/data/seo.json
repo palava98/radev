@@ -41,6 +41,12 @@
     "description": "Contact RADEVSEC to discuss a vulnerability assessment, employee awareness training, cloud security review or an annual cybersecurity subscription.",
     "ogType": "website"
   },
+  "careers": {
+    "path": "/careers",
+    "title": "Careers at RadevSec — Build With Us",
+    "description": "Explore careers at RadevSec across business development, cybersecurity engineering, penetration testing, and software engineering.",
+    "ogType": "website"
+  },
   "privacy": {
     "path": "/privacy",
     "title": "Privacy Policy | RADEVSEC",

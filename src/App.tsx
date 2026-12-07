@@ -6,6 +6,7 @@ import { ApproachPage } from './pages/ApproachPage'
 import { ArticleTemplatePage } from './pages/ArticleTemplatePage'
 import { ContactPage } from './pages/ContactPage'
 import { CookiesPage } from './pages/CookiesPage'
+import { CareersPage } from './pages/CareersPage'
 import { HomePage } from './pages/HomePage'
 import { InsightsPage } from './pages/InsightsPage'
 import { NotFoundPage } from './pages/NotFoundPage'
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="insights" element={<InsightsPage />} />
           <Route path="insights/article-template" element={<ArticleTemplatePage />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="careers" element={<CareersPage />} />
           <Route path="privacy" element={<PrivacyPage />} />
           <Route path="terms" element={<TermsPage />} />
           <Route path="cookies" element={<CookiesPage />} />

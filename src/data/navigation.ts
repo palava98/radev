@@ -4,6 +4,7 @@ export const mainNavigation = [
   { label: 'Plans', to: '/plans' },
   { label: 'Approach', to: '/approach' },
   { label: 'Insights', to: '/insights' },
+  { label: 'Careers', to: '/careers' },
   { label: 'Contact', to: '/contact' },
 ] as const
 

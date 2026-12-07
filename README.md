@@ -34,6 +34,29 @@ environment variables are configured:
 Until the first three required variables are configured, the site intentionally displays that form
 delivery is inactive and returns a clear `503` response. No credentials are stored in the frontend.
 
+## Careers applications
+
+The Careers page is available at `/careers`. Applications are submitted as multipart form data to
+`/api/apply`. The endpoint validates all fields and file types, stores application metadata in a
+private Cloudflare D1 database, stores CVs and supporting documents in a private R2 bucket, and
+sends a notification through Resend. Documents are never written to `public/` or served as public
+assets.
+
+Create a D1 database and an R2 bucket in Cloudflare, then apply
+`migrations/0001_applications.sql` to the D1 database. Bind them to the Pages project using:
+
+- D1 binding name: `DB`
+- R2 bucket binding name: `APPLICATIONS_BUCKET`
+
+Add these optional application-specific variables if preferred; otherwise the existing contact
+delivery values are reused:
+
+- `APPLICATION_TO`
+- `APPLICATION_FROM`
+
+The application endpoint requires the D1 binding, R2 binding, Resend configuration, and an allowed
+origin before it accepts submissions.
+
 ## Cloudflare Pages
 
 1. Create a Pages project connected to this repository.
@@ -42,6 +65,7 @@ delivery is inactive and returns a clear `503` response. No credentials are stor
 4. Add the contact-form variables as encrypted Pages Function environment variables.
 5. Add `https://www.radev.online` as the custom domain.
 6. Test `/api/contact` and a real enquiry after configuring email delivery.
+7. Test `/api/apply` with a non-sensitive test application after configuring D1, R2 and Resend.
 
 The legal pages are drafts and are explicitly marked as pending legal review. Confirm the legal
 entity details, contact details and provider-specific privacy information before publication.

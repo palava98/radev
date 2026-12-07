@@ -9,6 +9,8 @@
 - Per-route SEO component and post-build static metadata, canonical URLs and sitemap.
 - Locally stored logo, favicon, photography and Open Graph image.
 - Contact form validation, honeypot, consent handling and Cloudflare Pages Function integration.
+- Careers page with role-specific application links, validation, private document handling design,
+  D1 metadata storage and R2 document storage integration.
 - Clear inactive-delivery state when email environment variables are not configured.
 - Plan prices and scope notes checked against the supplied brief.
 
