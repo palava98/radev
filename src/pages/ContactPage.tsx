@@ -89,23 +89,21 @@ export function ContactPage() {
                   </div>
                   <div>
                     <dt className="text-xs text-white/40">Telephone</dt>
-                    <dd className="mt-1 flex flex-wrap items-center gap-2 text-sm text-white/55">
-                      Pending confirmation
-                      <span className="border border-white/15 px-1.5 py-0.5 font-mono text-[8.5px] uppercase tracking-[0.1em] text-white/35">
-                        Not yet published
-                      </span>
+                    <dd className="mt-1 text-sm text-white/80">
+                      <a href={`tel:${siteConfig.contact.telephone.replace(/\s+/g, '')}`} className="hover:text-brand">
+                        {siteConfig.contact.telephone}
+                      </a>
                     </dd>
                   </div>
                   <div>
                     <dt className="text-xs text-white/40">Email</dt>
-                    <dd className="mt-1 text-sm text-white/55">Pending confirmation</dd>
+                    <dd className="mt-1 text-sm text-white/80">
+                      <a href={`mailto:${siteConfig.contact.email}`} className="hover:text-brand">
+                        {siteConfig.contact.email}
+                      </a>
+                    </dd>
                   </div>
                 </dl>
-
-                <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-relaxed text-white/35">
-                  Official telephone and email addresses will be published once confirmed. Until
-                  then, please use the form.
-                </p>
 
                 <div className="mt-8 border-t border-white/10 pt-6">
                   <p className="meta text-white/35">What happens next</p>

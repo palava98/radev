@@ -134,7 +134,7 @@ export function TermsPage() {
         <h2 id="contact">Contact</h2>
         <p>
           Questions about these terms can be sent through the <a href="/contact">contact form</a>.
-          Official email and telephone details will be published once confirmed.
+          You can also email info@radev.online or call +237 682 797 217.
         </p>
 
         <Notice className="mt-10" title="Review notes for RADEVSEC">

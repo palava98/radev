@@ -76,7 +76,7 @@ export function CookiesPage() {
         <h2 id="contact">Contact</h2>
         <p>
           Questions about this policy can be sent through the <a href="/contact">contact form</a>.
-          Official email and telephone details will be published once confirmed.
+          You can contact RADEVSEC at info@radev.online or +237 682 797 217.
         </p>
 
         <Notice className="mt-10" title="Review notes for RADEVSEC">

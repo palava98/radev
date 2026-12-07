@@ -162,9 +162,8 @@ export function PrivacyPage() {
 
         <h2 id="contact">Contact</h2>
         <p>
-          Questions about this policy can be sent through the{' '}
-          <a href="/contact">contact form</a>. Official email and telephone details will be
-          published once confirmed.
+          Questions about this policy can be sent through the <a href="/contact">contact form</a>,
+          by email at info@radev.online, or by telephone on +237 682 797 217.
         </p>
 
         <Notice className="mt-10" title="Review notes for RADEVSEC">

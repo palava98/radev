@@ -11,8 +11,8 @@ export const siteConfig = {
   contact: {
     website: 'https://www.radev.online',
     location: 'Cameroon',
-    telephone: null as string | null,
-    email: null as string | null,
+    telephone: '+237 682 797 217',
+    email: 'info@radev.online',
   },
   /**
    * The legal pages are drafted as a starting point and must be reviewed by a
